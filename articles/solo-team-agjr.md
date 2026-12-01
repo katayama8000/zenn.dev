@@ -3,7 +3,7 @@ title: '一人チームになった気付き'
 emoji: '🦍'
 type: 'idea' # tech: 技術記事 / idea: アイデア
 topics: [backlog]
-published: false
+published: true
 ---
 
 この記事は、「Backlog World 2026ブログアドベントカレンダー」の30日目の記事です。他の方の記事もぜひご覧ください。

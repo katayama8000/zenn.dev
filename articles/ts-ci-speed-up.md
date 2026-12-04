@@ -1,5 +1,5 @@
 ---
-title: 'CI を速くして地球にエコ'
+title: '速いCI、地球にエコ'
 emoji: '🦍'
 type: 'tech'
 topics: ['TypeScript', 'CI', 'vite', 'vitest', 'backlog']

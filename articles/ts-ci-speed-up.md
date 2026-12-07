@@ -4,7 +4,7 @@ emoji: '🦍'
 type: 'tech'
 topics: ['TypeScript', 'CI', 'vite', 'vitest', 'backlog']
 published: true
-published_at: 2026-12-07 11:30
+published_at: 2026-12-07 11:00
 ---
 
 この記事は、ヌーラボブログリレー 2026 冬 Tech の 4 日目として投稿しています。

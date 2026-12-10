@@ -4,7 +4,6 @@ emoji: '🦍'
 type: 'tech'
 topics: ['TypeScript', 'CI', 'vite', 'vitest', 'backlog']
 published: true
-published_at: 2026-12-07 11:00
 ---
 
 この記事は、ヌーラボブログリレー 2026 冬 Tech の 4 日目として投稿しています。
@@ -13,7 +12,7 @@ https://adventar.org/calendars/12985
 
 結果発表のパートは全て AI が書いていて、それ以外は人間（自分）が書いています。
 
-## 遅いのは地球に害
+## 遅いのは地球に悪
 CI はどこかのサーバー上で動いていますよね。このご時世、AI がサーバーで動きまくって、電力を大量に消費しています。CI くらい速くして地球にエコにしておきたいですよね。今回はプロジェクト管理システムの Backlog の CI Speed Up チャレンジの結果を発表しようと思います。
 
 私は立場上 TypeScript のコードを触りやすかったので、基本的に TypeScript を修正しています。Backlog のバックエンドは主に Scala で書かれているので、今回の結果はフロントエンド（TypeScript）の CI の改善です。

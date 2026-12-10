@@ -1,7 +1,7 @@
 ---
 title: "Rust で Client(API Wrapper) を作る方法"
 emoji: "🦍"
-type: "tech" # tech: 技術記事 / idea: アイデア
+type: "tech"
 topics: ["Rust", "API"]
 published: true
 published_at: 2024-08-29 12:30

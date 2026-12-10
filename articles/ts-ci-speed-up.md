@@ -2,7 +2,7 @@
 title: '速いCI、地球にエコ'
 emoji: '🦍'
 type: 'tech'
-topics: ['TypeScript', 'CI', 'vite', 'vitest', 'backlog']
+topics: ['TypeScript', 'CI', 'vite', 'backlog', 'vitest']
 published: true
 ---
 

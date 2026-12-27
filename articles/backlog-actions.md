@@ -1,5 +1,5 @@
 ---
-title: 'Backlog Actions is out'
+title: 'Backlog Actions'
 emoji: '🦍'
 type: 'tech'
 topics: ['backlog', 'github', 'githubactions']
@@ -58,3 +58,5 @@ GitHub Actions をローカルで実行できるツール [act](https://github.c
 
 Backlog ユーザーの方でもしも使ってみたい方がいらしたら、GitHub に公開しているので、使ってもらい FB をいただけると助かります。
 リポジトリへのスターや、SNS 等でのつぶやきも開発の力になります。
+
+https://github.com/katayama8000/backlog-actions

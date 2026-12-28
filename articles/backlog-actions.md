@@ -1,5 +1,5 @@
 ---
-title: 'Backlog Actions is out'
+title: 'GitHub Actions ライクな Backlog Actions を開発した'
 emoji: '🦍'
 type: 'tech'
 topics: ['backlog', 'github', 'githubactions']
@@ -14,7 +14,7 @@ Nulab で開発者をしている [Katayama8000](https://github.com/katayama8000
 https://adventar.org/calendars/12985
 
 :::message alert
-**ご注意：** 本記事で紹介する「Backlog Actions」は個人の趣味プロジェクト（OSS）であり、株式会社ヌーラボおよび Backlog の公式機能・提供サービスではありません。Backlog の開発者が個人として開発した非公式ツールです。
+本記事で紹介する「Backlog Actions」は私、個人のプロジェクト（OSS）であり、株式会社ヌーラボおよび Backlog の公式機能・提供サービスではありません。
 :::
 
 ## 動機
@@ -37,15 +37,15 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - run: npm test
 ```
 
-現状使ってもらう分には、セルフホストを想定しています。クラウドサービスとして提供する方法もあるとは思いますが、企業の重要なソースコードや機密データをあずかるリスクを避けるため、あえて SaaS 化はしていません。Docker Compose を用意しているので、手元のマシンやプライベートなサーバーで安全に動かすことができます。
+現状使ってもらう分には、セルフホストを想定しています。クラウドサービスとして提供する方法もあるとは思いますが、企業の重要なソースコードや機密データをあずかるリスクを避けるためしていません。Docker Compose を用意しているので、手元のマシンやプライベートなサーバーで安全に動かすことができます。
 
 ## 実装方法
 
-GitHub Actions をローカルで実行できるツール [act](https://github.com/nektos/act) というライブラリに依存しています。これがなければ、ここまで形にすることはできなかったでしょう。素晴らしい OSS を公開・メンテナンスしてくださっている作者やコミュニティの皆さんに心から感謝します。
+GitHub Actions をローカルで実行できるツール [act](https://github.com/nektos/act) というライブラリに依存しています。これがなければ、ここまで形にすることはできなかったでしょう。素晴らしい OSS を公開・メンテナンスしてくださっている作者やコミュニティの皆さんに感謝します。
 
 詳細なアーキテクチャやコードが気になる方は、ぜひリポジトリを覗いてみてください（コードを AI に読み込ませて解説してもらうのもおすすめです）。
 

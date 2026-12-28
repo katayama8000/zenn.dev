@@ -1,9 +1,9 @@
 ---
-title: 'Backlog Actions'
+title: 'Backlog Actions is out'
 emoji: '🦍'
 type: 'tech'
 topics: ['backlog', 'github', 'githubactions']
-published: false
+published: true
 ---
 
 ## はじめに
